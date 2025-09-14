@@ -42,7 +42,7 @@ $(document).ready(function () {
     $("#contact-form").submit(function (event) {
         emailjs.init("MC31fVEfoKOUK309v");
 
-        emailjs.sendForm('service_6y70aeb', 'template_3ca4aim', '#contact-form')
+        emailjs.sendForm('service_odjl3qc', 'template_lk2vls8', '#contact-form')
             .then(function (response) {
                 console.log('SUCCESS!', response.status, response.text);
                 document.getElementById("contact-form").reset();
@@ -62,12 +62,12 @@ $(document).ready(function () {
 document.addEventListener('visibilitychange',
     function () {
         if (document.visibilityState === "visible") {
-            document.title = "Portfolio | Shams Nada";
-            $("#favicon").attr("href", "assets/images/headimg.png");
+            document.title = "Portfolio | Nazra tul Naeem";
+            $("#favicon").attr("href", "mainimg.jpeg");
         }
         else {
             document.title = "Come Back To Portfolio";
-            $("#favicon").attr("href", "assets/images/headimg.png");
+            $("#favicon").attr("href", "mainimg.jpeg");
         }
     });
 
