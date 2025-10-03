@@ -40,7 +40,7 @@ $(document).ready(function () {
 
     // <!-- emailjs to mail contact form data -->
     $("#contact-form").submit(function (event) {
-        emailjs.init("MC31fVEfoKOUK309v");
+        emailjs.init("m6vqwrjy9lx4BRxr9");
 
         emailjs.sendForm('service_odjl3qc', 'template_lk2vls8', '#contact-form')
             .then(function (response) {
